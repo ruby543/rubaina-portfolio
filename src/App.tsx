@@ -52,6 +52,13 @@ function App() {
 
   const projects = [
     {
+      title: 'Adversarial Robustness of NLP Models',
+      description: 'Stress-tested DistilBERT, RoBERTa, and Qwen2.5 against five adversarial attacks on SST-2 that flipped up to 96% of predictions, revealing word-swap attacks transfer far more reliably (44–53%) than typos (6–20%). I also engineered input defenses that restored typo-attack accuracy from 19.5% to 92.4% without losing clean accuracy, and manually audited 60+ edge cases to catch overstatements in automated similarity filters.',
+      technologies: ['Python', 'PyTorch', 'Hugging Face Transformers', 'SST-2'],
+      github: 'https://github.com/ruby543/Adversarial-Robustness-Attacks-on-NLP-Models-DistilBERT-RoBERTA-and-Qwen-',
+      featured: true
+    },
+    {
       title: 'AI Code Review Assistant',
       description: 'An automated DevSecOps tool built with Python and the Gemini API that audits GitHub pull requests for security and logic errors. It streamlines peer reviews by delivering real-time, AI-driven feedback via GitHub Actions and PyGitHub.',
       technologies: ['Python', 'GeminiAPI', 'GitHub Actions', 'PyGitHub'],
@@ -413,7 +420,7 @@ function App() {
           {/* Embed PDF Resume */}
     <div className="mt-10">
       <iframe
-        src="Rubaina-original-resume.pdf"
+        src="Rubaina_Roshan_Resume.pdf"
         title="Resume"
         width="100%"
         height="700px"
@@ -424,7 +431,7 @@ function App() {
     {/* Download Button */}
     <div className="mt-6 text-center">
       <a
-        href="Rubaina-original-resume.pdf"
+        href="Rubaina_Roshan_Resume.pdf"
         target="_blank"
         rel="noopener noreferrer"
         download
