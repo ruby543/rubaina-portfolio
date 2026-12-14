@@ -243,7 +243,7 @@ function App() {
       </h1>
 
       <p className="text-lg text-gray-400 leading-relaxed mb-6 max-w-xl">
-        Hi 👋, I'm Rubaina Roshan. I am passionate about building scalable applications that transform ideas into impactful realities. I love tackling complex challenges with creative tech solutions that make a real difference in the world.
+        Hi 👋, I'm Rubaina Roshan. I'm an MS in CS student at Kennesaw State who loves the space where software meets AI: building the systems, then stress-testing the models to make them stronger. I love working on projects that make a real impact in my community and that could change how we live and work.
       </p>
 
       {/* Buttons */}
